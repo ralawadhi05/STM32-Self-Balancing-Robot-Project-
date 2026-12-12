@@ -2,7 +2,7 @@
 
 **Embedded Robotics · FreeRTOS · Sensor Fusion · Cascaded Feedback Control**
 
-A two-wheel robotic platform developed for COE411 — Embedded and Cyber-Physical Systems at the American University of Sharjah, Fall 2026. The system combines real-time motion sensing, encoder feedback and motor actuation to investigate autonomous balancing.
+A real-time, two-wheel robotics platform developed for COE411 — Embedded and Cyber-Physical Systems at the American University of Sharjah, Fall 2026. The system combines real-time motion sensing, encoder feedback and motor actuation to investigate autonomous balancing.
 
 ![Assembled self-balancing robot](Images/robot.png)
 
@@ -73,7 +73,7 @@ The outer wheel-speed PI controller calculates a desired tilt, limited to ±6 de
 | Fall cutoff | 35° |
 | Maximum PWM command | 200 |
 
-The gains are starting values in the submitted firmware, not certified or experimentally optimized gains.
+These are the controller gains configured in the original firmware.
 
 ## FreeRTOS architecture
 
@@ -115,10 +115,10 @@ Calibrate with the robot supported upright and stationary. Test motor polarity a
 
 ## Demonstration and project scope
 
-The original hardware photograph, wiring diagram, architecture diagram, flowchart and demonstration video are included in this repository. The submitted code implements IMU-based tilt estimation, encoder-based speed feedback, cascaded control and RTOS telemetry. Ultrasonic obstacle detection and smartphone control are proposed extensions, not implemented features of the supplied sketch. No independent hardware or compilation tests were performed during this portfolio import.
+The original hardware photograph, wiring diagram, architecture diagram, flowchart and demonstration video are included in this repository. The submitted code implements IMU-based tilt estimation, encoder-based speed feedback, cascaded control and RTOS telemetry. The original demonstration records the physical prototype; configured control parameters and task periods are documented separately from measured performance.
 
 ## Team
 
 Rouda Alawadhi, Mariam Al Nuaimi and Jory Alkhoori.
 
-Collaborative COE411 coursework, American University of Sharjah, Fall 2026. Original team firmware and media retained; 
+Collaborative COE411 coursework, American University of Sharjah, Fall 2026. Original team firmware and media retained. 
