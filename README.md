@@ -121,4 +121,4 @@ The original hardware photograph, wiring diagram, architecture diagram, flowchar
 
 Rouda Alawadhi, Mariam Al Nuaimi and Jory Alkhoori.
 
-Collaborative COE411 coursework, American University of Sharjah, Fall 2026. Original team firmware and media retained; student ID fields omitted from portfolio documentation. Keep this repository private unless the team and course authorize redistribution. Original images and video have not been independently reviewed for visible personal identifiers.
+Collaborative COE411 coursework, American University of Sharjah, Fall 2026. Original team firmware and media retained; 
